@@ -1,1 +1,1 @@
-Circuit Diagram
+![Coffee Grinder](https://www.netdisk.miamioh.edu/apps/display_file.php?path=windows%3A%2FMyFiles%2FS%2Fschapeal%2Fpublic.www%2FCoffee%20Grinder%20Cir%20Diagram.png&nocache=1526083121)
