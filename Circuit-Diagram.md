@@ -1,0 +1,1 @@
+![](https://github.com/schape/ECE-387-Final-Project/blob/master/Coffee%20Grinder%20Cir%20Diagram.png?raw=true)
